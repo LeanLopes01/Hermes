@@ -27,13 +27,23 @@ As versões são publicadas em [Releases](https://github.com/LeanLopes01/Hermes/
 - `Hermes-Update-<versão>-win64.zip` — pacote usado pela atualização automática
 - `SHA256SUMS.txt` — somas de verificação dos arquivos
 
-Se a página ainda não tiver nenhuma versão, a primeira publicação está em preparação.
+Para instalar, baixe o `Hermes-Setup-<versão>.exe` da versão mais recente e execute. Não é preciso ser administrador do Windows.
+
+Os executáveis ainda não têm assinatura digital: se o Windows exibir **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
 
 ## Primeiro uso
 
-1. Instale e abra o Hermes.
-2. Na tela de login, escolha **Configurar acesso Google** e informe o Client ID.
-3. Entre com o Google. **A primeira conta que entrar será a administradora.**
+O login usa uma conta Google, e cada empresa cria o próprio Client ID (gratuito):
+
+1. Abra o [Google Cloud Console](https://console.cloud.google.com/) e crie um projeto.
+2. Em **Google Auth Platform**, preencha os dados do aplicativo. Se o público for "Externo" e o app estiver em teste, adicione como usuários de teste os e-mails que vão entrar.
+3. Em **Clientes → Criar cliente**, escolha o tipo **App para computador** e copie o **Client ID** e a **Chave secreta**.
+
+Depois, no Hermes:
+
+4. Instale e abra o programa.
+5. Na tela de login, clique em **Configurar acesso Google** e cole o Client ID e a chave secreta.
+6. Entre com o Google. **A primeira conta que entrar será a administradora.**
 
 ## Seus dados
 

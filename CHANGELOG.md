@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## 1.0.0 — em preparação
+## 1.0.0 — 2026-12-22
 
 Primeira versão do Hermes para Windows.
 
