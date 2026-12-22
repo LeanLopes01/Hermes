@@ -1,10 +1,10 @@
 # Histórico de versões
 
-## 1.0.0 — 2026-12-22
+## 1.0.1 — 2026-12-22
 
-Primeira versão do Hermes para Windows.
+Primeira versão pública do Hermes para Windows.
 
 - Pedidos, orçamentos, produção, catálogo, estoque e financeiro
 - Integração opcional com o Olist Tiny
-- Login com conta Google
+- Entrada com conta Google, com acesso liberado pelo fornecedor
 - Atualização automática com verificação de integridade e restauração em caso de falha

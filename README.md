@@ -16,8 +16,8 @@ ERP para Windows voltado a confecções e pequenas indústrias. Roda no próprio
 ## Requisitos
 
 - Windows 10 ou 11 de 64 bits
-- Conta Google e um Client ID OAuth do tipo "App para computador"
-- Internet para o login, para as atualizações e para a integração com o Olist
+- Conta Google com acesso liberado pelo fornecedor do Hermes
+- Internet para entrar, para as atualizações e para a integração com o Olist
 
 ## Download
 
@@ -33,17 +33,11 @@ Os executáveis ainda não têm assinatura digital: se o Windows exibir **"O Win
 
 ## Primeiro uso
 
-O login usa uma conta Google, e cada empresa cria o próprio Client ID (gratuito):
+1. Peça ao fornecedor a liberação do e-mail Google de cada pessoa que vai usar o programa.
+2. Instale e abra o Hermes.
+3. Clique em **Entrar com Google**.
 
-1. Abra o [Google Cloud Console](https://console.cloud.google.com/) e crie um projeto.
-2. Em **Google Auth Platform**, preencha os dados do aplicativo. Se o público for "Externo" e o app estiver em teste, adicione como usuários de teste os e-mails que vão entrar.
-3. Em **Clientes → Criar cliente**, escolha o tipo **App para computador** e copie o **Client ID** e a **Chave secreta**.
-
-Depois, no Hermes:
-
-4. Instale e abra o programa.
-5. Na tela de login, clique em **Configurar acesso Google** e cole o Client ID e a chave secreta.
-6. Entre com o Google. **A primeira conta que entrar será a administradora.**
+A primeira conta liberada que entrar em uma instalação será a administradora. As demais precisam também ser cadastradas pela administradora dentro do Hermes.
 
 ## Seus dados
 
