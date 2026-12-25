@@ -7,15 +7,18 @@ ERP para Windows voltado a confecções e pequenas indústrias. Roda no próprio
 - Pedidos e orçamentos
 - Produção por salas, em quadro Kanban
 - Catálogo de produtos com grade e ficha de materiais
-- Estoque e entrada de notas fiscais
+- Estoque, matérias-primas com consumo por produto e entrada de notas fiscais
+- Marketplace: resumo do que vendeu, do que embalar e do que imprimir
 - Financeiro: contas a pagar e a receber
 - Integração opcional com o Olist Tiny
 - Login com conta Google e permissões por função
+- Uso em rede: computador principal, computadores adicionais e celulares da equipe
+- Dados criptografados e backup diário
 - Atualização automática pelo próprio programa
 
 ## Requisitos
 
-- Windows 10 ou 11 de 64 bits
+- Windows 10 ou 11 de 64 bits, com permissão de administrador para instalar
 - Conta Google com acesso liberado pelo fornecedor do Hermes
 - Internet para entrar, para as atualizações e para a integração com o Olist
 
@@ -27,7 +30,13 @@ As versões são publicadas em [Releases](https://github.com/LeanLopes01/Hermes/
 - `Hermes-Update-<versão>-win64.zip` — pacote usado pela atualização automática
 - `SHA256SUMS.txt` — somas de verificação dos arquivos
 
-Para instalar, baixe o `Hermes-Setup-<versão>.exe` da versão mais recente e execute. Não é preciso ser administrador do Windows.
+Para instalar, baixe o `Hermes-Setup-<versão>.exe` da versão mais recente e execute. O Windows pede permissão de administrador.
+
+O instalador pergunta como o computador será usado:
+
+- **Computador principal:** usa o Hermes e guarda os dados da empresa
+- **Computador adicional:** usa os dados de outro computador
+- **Servidor dedicado:** só guarda os dados, sem abrir o programa
 
 Os executáveis ainda não têm assinatura digital: se o Windows exibir **"O Windows protegeu o computador"**, clique em **Mais informações → Executar assim mesmo**.
 
@@ -37,11 +46,22 @@ Os executáveis ainda não têm assinatura digital: se o Windows exibir **"O Win
 2. Instale e abra o Hermes.
 3. Clique em **Entrar com Google**.
 
-A primeira conta liberada que entrar em uma instalação será a administradora. As demais precisam também ser cadastradas pela administradora dentro do Hermes.
+Cada conta liberada entra com a função definida pelo fornecedor. Sem uma função definida, a conta nova entra como administradora.
 
 ## Seus dados
 
-Banco de dados, arquivos e configurações ficam em `%LOCALAPPDATA%\Hermes` e são preservados em atualizações e na desinstalação. Faça cópias de segurança dessa pasta.
+Os dados ficam no computador principal e são preservados em atualizações e na desinstalação:
+
+- `%PROGRAMDATA%\Hermes`, quando o Hermes foi instalado pelo instalador da versão 3.0.0
+- `%LOCALAPPDATA%\Hermes`, quando veio da versão 1.0.1 pela atualização automática
+
+O banco de dados é criptografado e o Hermes faz um backup por dia. Guarde o código mostrado no botão **Código de recuperação**: ele permite restaurar um backup em outro computador.
+
+O Hermes envia dados anônimos de uso das telas.
+
+## Atualização da versão 1.0.1
+
+Na primeira abertura da 3.0.0, os dados são convertidos para o banco criptografado, com uma cópia de segurança feita antes. Depois disso, a versão 1.0.1 não abre mais esses dados.
 
 ## Licença
 
